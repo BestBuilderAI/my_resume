@@ -2,10 +2,12 @@
 
 AI Engineer / LLM Developer — визитка-портфолио для HR.
 
-**Live:** https://bestbuilderai.github.io/my_resume/  
-*(после merge [PR #2](https://github.com/BestBuilderAI/my_resume/pull/2) и включения Pages → GitHub Actions)*
+**Live:** https://bestbuilderai.github.io/my_resume/
 
-Временно работает на форке: https://paladdy.github.io/my_resume/
+### GitHub Pages setup (один раз)
+**Settings → Pages → Source:** Deploy from branch → **gh-pages** → **/ (root)** → Save
+
+После каждого push в `main` workflow автоматически обновляет `gh-pages`.
 
 ## Запуск локально
 
