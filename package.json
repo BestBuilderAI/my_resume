@@ -1,0 +1,16 @@
+{
+  "name": "my_resume",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "screenshots": "node scripts/capture-screenshots.js",
+    "serve": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "playwright": "^1.61.1"
+  }
+}
