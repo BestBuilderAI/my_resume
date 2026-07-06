@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Даниил Рамкулов — AI Engineer / LLM Developer</title>
+  <meta name="description" content="AI-инженер с фокусом на LLM, RAG, n8n и production-интеграции. 4+ года опыта. SpySee, FastAPI, Kafka, GenAI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <nav class="nav">
+    <a href="#" class="nav-logo">DR<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="#about">Обо мне</a>
+      <a href="#experience">Опыт</a>
+      <a href="#projects">Проекты</a>
+      <a href="#stack">Стек</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <a href="#contact" class="nav-cta">Связаться</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        Открыт к предложениям · Remote & Relocate
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Даниил</span>
+        <span class="line accent">Рамкулов</span>
+      </h1>
+      <p class="hero-role">AI Engineer · LLM Developer · Fullstack</p>
+      <p class="hero-desc">
+        AI-инженер бизнес-автоматизации: LLM, RAG, n8n и микросервисы в production.
+        4+ года — от автоматизации продаж и документооборота до billing-платформ и GenAI Copilot.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
+        <a href="https://t.me/devproddan" target="_blank" rel="noopener" class="btn btn-ghost">@devproddan</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">3–4×</span>
+          <span class="stat-label">ускорение support RAG</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">85%</span>
+          <span class="stat-label">лидов обработано AI</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">−40%</span>
+          <span class="stat-label">затрат на billing-инфру</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">rag_copilot.py</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">async def</span> <span class="fn">generate_support_draft</span>(query: <span class="ty">str</span>):
+    chunks = <span class="kw">await</span> vector_db.<span class="fn">search</span>(query, top_k=<span class="num">5</span>)
+    context = billing_db.<span class="fn">get_user_context</span>(user_id)
+    
+    response = <span class="kw">await</span> llm.<span class="fn">generate</span>(
+        prompt=build_grounded_prompt(query, chunks, context),
+        guardrails=[<span class="str">"no_hallucination"</span>, <span class="str">"cite_sources"</span>]
+    )
+    <span class="kw">return</span> response.with_sources(chunks)</code></pre>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-label">01 — Обо мне</div>
+      <div class="about-grid">
+        <h2 class="section-title">AI-инженер<br><em>бизнес-автоматизации</em></h2>
+        <div class="about-text">
+          <p>
+            Связываю бизнес-процессы с production-решениями: LLM, RAG, n8n и event-driven интеграции.
+            Фокус — автоматизация продаж, финансов, поддержки и документооборота с измеримым результатом
+            для компании.
+          </p>
+          <p>
+            Проектирую цепочки «задача → автоматизация → метрика»: автозаполнение лидов и оценка менеджеров,
+            парсинг счетов в ERP, RAG Copilot для support, billing-контуры с гарантией доставки событий.
+            Опыт на платформе <a href="https://spynsee.com/" target="_blank" rel="noopener">Spy&See</a> (Creator Economy, США/Европа)
+            и в digital-агентстве с R&D-направлением.
+          </p>
+          <div class="about-focus">
+            <div class="about-focus-item">
+              <strong>Продажи</strong>
+              <span>LLM-обработка звонков, лиды, нейро-тренер</span>
+            </div>
+            <div class="about-focus-item">
+              <strong>Финансы</strong>
+              <span>Email → n8n → Azure DI → Odoo</span>
+            </div>
+            <div class="about-focus-item">
+              <strong>Support & Billing</strong>
+              <span>RAG Copilot, классификатор, Kafka + n8n</span>
+            </div>
+          </div>
+          <div class="about-tags">
+            <span>Бизнес-автоматизация</span>
+            <span>LLM / RAG</span>
+            <span>n8n</span>
+            <span>FastAPI</span>
+            <span>Kafka</span>
+            <span>Workflow automation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-label">02 — Опыт работы</div>
+      <h2 class="section-title">Карьерный <em>путь</em></h2>
+      <div class="timeline">
+        <article class="timeline-item featured">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Разработчик AI-интеграций · ООО «ЦПР»</h3>
+            <p class="timeline-project">Spy&See — международный B2B2C SaaS for Creators · США, Канада, Европа</p>
+            <p class="timeline-about">Платформа Creator Economy: подписки, PPV, Spy Stories, billing для авторов и фанатов. Кросс-функциональная команда ~10 человек.</p>
+            <ul>
+              <li><strong>Сервис «Магазин»</strong> + интеграция с billing — покупки, транзакции, связка с платёжным контуром</li>
+              <li><strong>Сервис «Авторы»</strong> — контракты по роялти между авторами и студиями</li>
+              <li><strong>Избранное</strong>, <strong>уведомления</strong>, пересборка <strong>главной ленты</strong> под современные тренды рынка</li>
+              <li><strong>LLM-классификатор ошибок</strong> — категоризация инцидентов и маршрутизация в support</li>
+              <li>Support RAG Copilot — pgvector, Grounded Generation; ускорение тикетов в <strong>3–4×</strong></li>
+              <li>Event-driven billing: webhook-gateway → n8n queue mode → Kafka; DLQ/retry — <strong>100%</strong> доставка платежей, <strong>−40%</strong> затрат на инфру</li>
+            </ul>
+            <div class="timeline-stack">Python · FastAPI · n8n · Kafka · pgvector · K8s · GitLab CI</div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Инженер интеграций · ООО «ИНТЕЛСИБ ТЕХНОЛОГИИ»</h3>
+            <p class="timeline-about">Digital-агентство с R&D-отделом. Проектирование AI-автоматизации для sales, finance и операционных процессов.</p>
+            <ul>
+              <li><strong>Автозаполнение лидов после звонка</strong> — менеджеры стали тратить больше времени на продажи, а не на CRM; вклад в рост прибыли компании до <strong>40%</strong></li>
+              <li><strong>Нейро-тренер</strong> — выявление узких мест в коммуникации с клиентами; повышение качества продаж на <strong>50%</strong></li>
+              <li>AI agent-router (FastAPI + n8n + LLM) — стабильная обработка <strong>85%</strong> входящих лидов</li>
+            </ul>
+            <div class="flow-pipeline">
+              <span class="flow-title">Автоматизация счетов в Odoo</span>
+              <div class="flow-steps">
+                <span>Email</span><span class="flow-arrow">→</span>
+                <span>n8n</span><span class="flow-arrow">→</span>
+                <span>PDF / PNG</span><span class="flow-arrow">→</span>
+                <span>Azure DI</span><span class="flow-arrow">→</span>
+                <span>JSON</span><span class="flow-arrow">→</span>
+                <span>n8n</span><span class="flow-arrow">→</span>
+                <span>Odoo черновик</span>
+              </div>
+              <p class="flow-note">Поля платёжки заполнены автоматически — бухгалтеру остаётся сверить сумму и договор</p>
+            </div>
+            <div class="timeline-stack">Python · FastAPI · n8n · Azure DI · Odoo · Metabase · Kafka</div>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Python-разработчик · ООО «АЛЬТЕРНАТИВА»</h3>
+            <ul>
+              <li>BFF на FastAPI для платформы Action 360 (B2B)</li>
+              <li>JWT + RBAC, автоматизация модерации и саппорта (−70% ручной нагрузки)</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-label">03 — Портфолио</div>
+      <h2 class="section-title">Работа и <em>проекты</em></h2>
+
+      <div class="projects-block">
+        <div class="projects-block-header">
+          <h3 class="projects-block-title">Основная работа</h3>
+          <p class="projects-block-desc">Международный продукт · AI-интеграции, backend, GenAI, billing</p>
+        </div>
+        <article class="project-card project-featured project-work">
+          <div class="project-image">
+            <img src="public/screenshots/spynsee.png" alt="Spy&See — Creator Economy Platform" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://spynsee.com/" target="_blank" rel="noopener" class="project-link">Открыть сайт →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags-row">
+              <span class="project-tag primary">Основная работа</span>
+              <span class="project-tag work">AI-интеграции</span>
+              <span class="project-tag work-muted">ООО «ЦПР»</span>
+            </div>
+            <h3>Spy&See</h3>
+            <p class="project-role">Разработчик AI-интеграций · B2B2C SaaS for Creators</p>
+            <p><strong>О компании:</strong> международная Creator Economy платформа — Spy Stories, подписки, PPV, billing для авторов. Аудитория США, Канада, Европа.</p>
+            <p><strong>Что разрабатывал:</strong> микросервисы магазина (с billing-интеграцией), авторов с контрактами по роялти, избранного, уведомлений; редизайн главной ленты; LLM-классификатор, Support RAG, event-driven billing на Kafka + n8n.</p>
+            <div class="project-tech">
+              <span>Shop API</span><span>Authors</span><span>Favorites</span><span>Notifications</span><span>Feed</span><span>LLM</span><span>RAG</span><span>Kafka</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="platform-modules">
+          <span class="platform-modules-label">Архитектура платформы · 5+ микросервисов в SOA из 20+</span>
+          <div class="modules-grid">
+            <div class="module-card">
+              <strong>Магазин</strong>
+              <span>Покупки, billing-интеграция, транзакции</span>
+            </div>
+            <div class="module-card">
+              <strong>Авторы</strong>
+              <span>Контракты по роялти · авторы ↔ студии</span>
+            </div>
+            <div class="module-card">
+              <strong>Избранное</strong>
+              <span>Сохранение и управление контентом</span>
+            </div>
+            <div class="module-card">
+              <strong>Уведомления</strong>
+              <span>Event-driven доставка пользователям</span>
+            </div>
+            <div class="module-card">
+              <strong>Главная лента</strong>
+              <span>Пересборка под тренды Creator Economy</span>
+            </div>
+            <div class="module-card module-card-ai">
+              <strong>AI-слой</strong>
+              <span>LLM-классификатор · Support RAG · Guardrails</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-block projects-block-vibe">
+        <div class="projects-block-header">
+          <h3 class="projects-block-title">Fullstack · vibe-code</h3>
+          <p class="projects-block-desc">Side-проекты и коммерческая вёрстка — fullstack с фронтом</p>
+        </div>
+        <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-image">
+            <img src="public/screenshots/recharge-city.png" alt="Recharge City — аренда powerbank в NYC" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://recharge.city/" target="_blank" rel="noopener" class="project-link">Открыть сайт →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Fullstack</span>
+            <h3>Recharge City</h3>
+            <p>Fullstack-сайт с фронтом для международной IT-компании — шеринг powerbank-ов в Нью-Йорке. 20 000+ станций, 37 000+ аренд/месяц.</p>
+            <div class="project-tech">
+              <span>React</span><span>Mobile</span><span>Payments</span><span>Maps</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="public/screenshots/fujiprod.png" alt="FUJIPROD — музыкальная дистрибуция" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://fujiprod.com/" target="_blank" rel="noopener" class="project-link">Открыть сайт →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Fullstack</span>
+            <h3>FUJI Production</h3>
+            <p>Сайт музыкальной дистрибуции — 3500+ релизов на 150+ стриминговых сервисов по всему миру.</p>
+            <div class="project-tech">
+              <span>Web</span><span>CMS</span><span>API</span><span>Analytics</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-image-mobile">
+            <img src="public/screenshots/visionai-bot.png" alt="VISION AI — бот автовыдачи AI-инструментов" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://t.me/VISIONAI_GENERATIONBOT" target="_blank" rel="noopener" class="project-link">Открыть бота →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag ai">AI / Bot</span>
+            <h3>VISION AI</h3>
+            <p>Telegram-бот автовыдачи AI-инструментов: доступ к сервисам генерации изображений, работы с кодом и другим LLM-инструментам — подписка и выдача ключей в одном месте.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Telegram API</span><span>LLM Tools</span><span>Subscriptions</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="public/screenshots/pgrt-11.png" alt="УК ПЖРТ-11 — управляющая компания Самара" loading="lazy">
+            <div class="project-overlay">
+              <a href="https://pgrt-11.ru/" target="_blank" rel="noopener" class="project-link">Открыть сайт →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Fullstack</span>
+            <h3>УК «ПЖРТ-11»</h3>
+            <p>Сайт управляющей компании ЖКХ г. Самара — 76 домов, заявки жильцов, документы и контакты.</p>
+            <div class="project-tech">
+              <span>Web</span><span>CMS</span><span>Forms</span><span>Responsive</span>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="section stack">
+    <div class="container">
+      <div class="section-label">04 — Технологии</div>
+      <h2 class="section-title">Стек <em>инструментов</em></h2>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h4>AI / LLM</h4>
+          <div class="stack-items">
+            <span>OpenAI API</span><span>RAG</span><span>LangChain</span><span>LangSmith</span><span>CrewAI</span>
+            <span>Prompt Engineering</span><span>Guardrails</span><span>Embeddings</span><span>MCP</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>Backend</h4>
+          <div class="stack-items">
+            <span>Python</span><span>FastAPI</span><span>JavaScript</span><span>Django</span><span>Go</span>
+            <span>REST API</span><span>OAuth2</span><span>SQLAlchemy</span><span>TortoiseORM</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>Data & Events</h4>
+          <div class="stack-items">
+            <span>PostgreSQL</span><span>pgvector</span><span>Qdrant</span><span>Redis</span>
+            <span>Kafka</span><span>Google Sheets</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>DevOps & Automation</h4>
+          <div class="stack-items">
+            <span>Docker</span><span>Kubernetes</span><span>GitLab CI/CD</span><span>nginx</span>
+            <span>n8n</span><span>Azure DI</span><span>Odoo</span><span>Metabase</span><span>HMAC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-content">
+          <div class="section-label">05 — Контакты</div>
+          <h2 class="section-title">Давайте<br><em>работать вместе</em></h2>
+          <p>AI Engineer / LLM Developer · Remote & Relocate</p>
+          <div class="contact-links">
+            <a href="tel:+79531560691" class="contact-item">
+              <span class="contact-icon">📱</span>
+              <span>+7 (953) 156-06-91</span>
+            </a>
+            <a href="https://t.me/devproddan" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-icon">✈️</span>
+              <span>@devproddan</span>
+            </a>
+          </div>
+          <div class="contact-meta">
+            <span>Английский B2</span>
+            <span>·</span>
+            <span>Remote & Relocate</span>
+          </div>
+        </div>
+        <div class="contact-visual">
+          <div class="contact-ring"></div>
+          <div class="contact-ring ring-2"></div>
+          <span class="contact-initials">DR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Даниил Рамкулов · AI Engineer Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
