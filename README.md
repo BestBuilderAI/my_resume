@@ -2,7 +2,10 @@
 
 AI Engineer / LLM Developer — визитка-портфолио для HR.
 
-**Live:** https://bestbuilderai.github.io/my_resume/
+**Live:** https://bestbuilderai.github.io/my_resume/  
+*(после merge [PR #2](https://github.com/BestBuilderAI/my_resume/pull/2) и включения Pages → GitHub Actions)*
+
+Временно работает на форке: https://paladdy.github.io/my_resume/
 
 ## Запуск локально
 
